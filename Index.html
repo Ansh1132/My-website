@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Social Boost Packages</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #0f172a;
+      color: #fff;
+    }
+    header {
+      background: #020617;
+      padding: 16px;
+      text-align: center;
+      font-size: 22px;
+      font-weight: bold;
+    }
+    .container {
+      padding: 16px;
+      max-width: 900px;
+      margin: auto;
+    }
+    h2 {
+      margin-top: 28px;
+      border-bottom: 2px solid #334155;
+      padding-bottom: 6px;
+    }
+    .card {
+      background: #020617;
+      border: 1px solid #334155;
+      border-radius: 10px;
+      padding: 14px;
+      margin: 12px 0;
+    }
+    .price {
+      font-size: 18px;
+      font-weight: bold;
+      color: #22c55e;
+    }
+    button {
+      margin-top: 10px;
+      padding: 10px 14px;
+      background: #2563eb;
+      border: none;
+      border-radius: 6px;
+      color: #fff;
+      font-size: 15px;
+      cursor: pointer;
+      width: 100%;
+    }
+    button:hover {
+      background: #1d4ed8;
+    }
+    .qr {
+      text-align: center;
+      margin-top: 30px;
+    }
+    footer {
+      text-align: center;
+      font-size: 13px;
+      opacity: 0.7;
+      margin: 20px 0;
+    }
+  </style>
+</head>
+<body>
+
+<header>🔥 Social Media Boost Packages 🔥</header>
+
+<div class="container">
+
+  <h2>👀 Views</h2>
+  <div class="card">
+    10K Views – <span class="price">₹100</span><br>
+    ⏱ 1–2 Days
+    <button onclick="order('10K Views - ₹100')">Order Now</button>
+  </div>
+
+  <div class="card">
+    20K Views – <span class="price">₹180</span><br>
+    ⏱ 3–4 Days
+    <button onclick="order('20K Views - ₹180')">Order Now</button>
+  </div>
+
+  <div class="card">
+    50K Views – <span class="price">₹450</span><br>
+    ⏱ 5–6 Days
+    <button onclick="order('50K Views - ₹450')">Order Now</button>
+  </div>
+
+  <h2>👤 Followers</h2>
+  <div class="card">
+    120 Followers – <span class="price">₹100</span><br>
+    ⏱ 2 Days
+    <button onclick="order('120 Followers - ₹100')">Order Now</button>
+  </div>
+
+  <div class="card">
+    200 Followers – <span class="price">₹250</span><br>
+    ⏱ 4–5 Days
+    <button onclick="order('200 Followers - ₹250')">Order Now</button>
+  </div>
+
+  <div class="card">
+    500 Followers – <span class="price">₹450</span><br>
+    ⏱ 9–10 Days
+    <button onclick="order('500 Followers - ₹450')">Order Now</button>
+  </div>
+
+  <h2>❤️ Likes</h2>
+  <div class="card">
+    100 Likes – <span class="price">₹100</span><br>
+    ⏱ 2 Days
+    <button onclick="order('100 Likes - ₹100')">Order Now</button>
+  </div>
+
+  <div class="card">
+    250 Likes – <span class="price">₹200</span><br>
+    ⏱ 5 Days
+    <button onclick="order('250 Likes - ₹200')">Order Now</button>
+  </div>
+
+  <div class="qr">
+    <h2>💰 Pay via FamPay</h2>
+    <p>(QR image baad me add kar sakta hai)</p>
+  </div>
+
+</div>
+
+<footer>
+  Orders are processed manually • No refunds after start
+</footer>
+
+<script>
+  function order(pkg) {
+    alert(
+      "Order Selected:\\n" +
+      pkg +
+      "\\n\\nPayment karne ke baad screenshot bhejo."
+    );
+  }
+</script>
+
+</body>
+</html>
